@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./images/journal.jpg" alt="Spider-Man Banner" width="100%">
-
 # Leandro Custódio
 
 **Engenheiro de Software · Backend e Agentes de IA**
